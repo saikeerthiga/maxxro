@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maxora Fitness Zone | Premium Gym</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+
+    <!-- Preloader (Optional but adds premium feel) -->
+    <div id="preloader">
+        <img src="assets/logo.png" alt="Maxora Fitness Zone Logo" class="preloader-logo">
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">MAXORA</span>
+                <span class="logo-sub">FITNESS ZONE</span>
+            </a>
+            <div class="menu-items">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="#contact" class="btn btn-primary nav-cta">Join Now</a>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <div class="close-menu"><i class="fas fa-times"></i></div>
+        <div class="mobile-links">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#testimonials" class="mobile-link">Testimonials</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="#contact" class="btn btn-primary mobile-cta">Join Now</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-headline">Unleash Your Prime</h1>
+            <p class="hero-subtext">Experience an elite fitness journey in a state-of-the-art environment built for those who demand the best.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary btn-large">Start Your Journey</a>
+                <a href="#services" class="btn btn-secondary btn-large">Explore Services</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The Maxora Experience</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3 class="about-subtitle">Elevating Fitness Standards</h3>
+                    <p>At Maxora Fitness Zone, we redefine the standard of physical training. Our facility is designed to provide an unparalleled workout experience, combining premium equipment, expert guidance, and a supportive community.</p>
+                    <p>Whether you're beginning your fitness journey or pushing the boundaries of athletic performance, our environment is tailored to help you achieve your goals.</p>
+                    <p>Every fitness journey begins with a detailed assessment and consultation. We understand your goals, body condition, and lifestyle before designing a personalized training plan. This ensures safe, effective, and result-driven progress tailored specifically to you.</p>
+                    <ul class="core-highlights">
+                        <li><i class="fas fa-check-circle"></i> Fitness Assessment</li>
+                        <li><i class="fas fa-check-circle"></i> Consultation</li>
+                    </ul>
+                </div>
+                
+                <div class="about-details">
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="far fa-clock"></i></div>
+                        <div class="detail-text">
+                            <h4>Opening Hours</h4>
+                            <p>Mon - Sat: 5:30 AM - 10:00 PM</p>
+                            <p>Sunday: 6:30 AM - 12:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="detail-text">
+                            <h4>Location</h4>
+                            <p>1st Floor, Plot No. 124, Keshavardhini Nagar,<br>Periya Kolathuvancheri, Iyyappanthangal,<br>Chennai, Tamil Nadu 600122</p>
+                            <a href="https://maps.app.goo.gl/8wcbPmkipxQ4jATY9?g_st=ac" target="_blank" class="text-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="detail-text">
+                            <h4>Contact Us</h4>
+                            <p>Phone: <a href="tel:+917550084480" class="text-link-simple">+91 7550084480</a></p>
+                            <p>Email: <a href="mailto:maxorafitnesszone@gmail.com" class="text-link-simple">maxorafitnesszone@gmail.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fab fa-instagram"></i></div>
+                        <div class="detail-text">
+                            <h4>Follow Us</h4>
+                            <p><a href="https://www.instagram.com/maxorafitnesszone/" target="_blank" class="text-link-simple">@maxorafitnesszone</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Premium Services</h2>
+                <div class="divider center"></div>
+                <p class="section-subtitle">Comprehensive fitness solutions designed to maximize your potential.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-dumbbell"></i></div>
+                    <h3 class="service-title">Strength & Conditioning</h3>
+                    <p class="service-desc">State-of-the-art free weights and resistance machines for targeted muscle building and functional strength.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-running"></i></div>
+                    <h3 class="service-title">Cardio & Endurance</h3>
+                    <p class="service-desc">Premium cardiovascular equipment to boost stamina, burn calories, and improve heart health.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-users"></i></div>
+                    <h3 class="service-title">Personal Training</h3>
+                    <p class="service-desc">One-on-one customized coaching to ensure proper form, motivation, and accelerated results.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-apple-alt"></i></div>
+                    <h3 class="service-title">Nutrition Guidance</h3>
+                    <p class="service-desc">Expert dietary advice and personalized meal planning to complement your physical training.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Why Choose Us -->
+    <section class="why-us-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Us</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="features-list">
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span class="feature-text">Modern And Fully Equipped Facility</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span class="feature-text">Certified & Experienced Trainers For All Levels</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span class="feature-text">Customized Plans For Every Individual Goal</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span class="feature-text">Focus On Strength, Endurance & Overall Fitness</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span class="feature-text">Guidance On Lifestyle, Habits & Fitness Discipline</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle feature-icon"></i>
+                    <span class="feature-text">Community-Driven Environment For Extra Motivation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Our Facility</h2>
+                <div class="divider center"></div>
+                <p class="section-subtitle">A glimpse into the elite training environment at Maxora.</p>
+            </div>
+            
+            <div class="gallery-container">
+                <div class="swiper gallery-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="gallery-card">
+                                <img src="assets/max1.jpeg" alt="Maxora Fitness Zone Facility 1">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="gallery-card">
+                                <img src="assets/max2.jpeg" alt="Maxora Fitness Zone Facility 2">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="gallery-card">
+                                <img src="assets/max3.jpeg" alt="Maxora Fitness Zone Facility 3">
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="gallery-card">
+                                <img src="assets/max5.jpeg" alt="Maxora Fitness Zone Facility 5">
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="gallery-card">
+                                <img src="assets/max7.jpeg" alt="Maxora Fitness Zone Facility 7">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Navigation Buttons -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    
+                    <!-- Pagination -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Video Spotlight Section -->
+    <section class="video-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Experience the Energy</h2>
+                <div class="divider center"></div>
+                <p class="section-subtitle">Take a virtual tour of our premium training facility.</p>
+            </div>
+            
+            <div class="video-outer-wrapper">
+                <div class="video-wrapper">
+                    <div class="video-container">
+                        <video controls playsinline preload="metadata">
+                            <source src="assets/video.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="video-info text-center">
+                <p class="video-caption">Join the Maxora community today and transform your life.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Testimonials</h2>
+                <div class="divider center"></div>
+                <p class="section-subtitle">Real experiences from our dedicated members.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <!-- 1. Praveena A -->
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <div class="testimonial-content">
+                        <p>"I've been going to Maxora Gym for about 2 months now, and I genuinely really like it. The place is well-maintained, and has a really comfortable vibe. The trainers are helpful and supportive whenever needed, but they also let you do your own thing, which I appreciate a lot. Overall, it's been a great place for me to stay consistent, and I'm really happy I joined Maxora Gym."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4 class="author-name">Praveena A</h4>
+                        <p class="author-role">Member</p>
+                    </div>
+                </div>
+
+                <!-- 2. Juhi J (New) -->
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <div class="testimonial-content">
+                        <p>"The experience of fitness assessment & consultation was excellent. The consultation was based on my present body fat percentage data and history of injuries, along with the assessment designed by the gym. The workout routine followed by the consultation was very much personalized and good. Nice efforts by the gym trainers. Thanks."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4 class="author-name">Juhi J</h4>
+                        <p class="author-role">Member</p>
+                    </div>
+                </div>
+
+                <!-- 3. Praveen Kumar S -->
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <div class="testimonial-content">
+                        <p>"I've had a great experience at Maxora Fitness Zone. The environment is very positive and motivating, which makes it easier to stay consistent with workouts. The trainers are focused, supportive, and always ready to guide you with the right techniques. The gym is well-equipped with all the required equipment for a complete workout. Whether you are a beginner or experienced, Maxora Fitness provides the right space and support to achieve your fitness goals."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4 class="author-name">Praveen Kumar S</h4>
+                        <p class="author-role">Member</p>
+                    </div>
+                </div>
+
+                <!-- 4. Rajakumar J -->
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <div class="testimonial-content">
+                        <p>"Initially felt nervous while joining here as I'm new to this gym and locality but instructer and trainer were very friendly and easily approachable whenever I ask any doubts..Gym also very neat and spacious.. I'm impressed with the way they monitoring individuals and helping them to to reach their goal..After taking consultation with the trainer I'm confident on my journey to lose weight and got clear idea about the process... Thankyou for your continuous inspiration this means a lot"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4 class="author-name">Rajakumar J</h4>
+                        <p class="author-role">Member</p>
+                    </div>
+                </div>
+
+                <!-- 5. Rajsowmiya S (New) -->
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <div class="testimonial-content">
+                        <p>"I joined this gym one month back and my experience has been really good. They conducted a proper assessment and created a workout plan for the next 3 months, which I never experienced in my previous gym. The trainers are very supportive and always make sure we maintain the correct posture. They also remember our routines and suggest alternative workouts whenever needed. Overall, it's a very motivating place to work out."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4 class="author-name">Rajsowmiya S</h4>
+                        <p class="author-role">Member</p>
+                    </div>
+                </div>
+
+                <!-- 6. Balaje SC -->
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <div class="testimonial-content">
+                        <p>"I really enjoy working out in Maxora. The gym is always clean and well-maintained, and the trainers are supportive and available whenever I need guidance. It has all the equipment required, and the spacious, calm environment makes workouts comfortable and motivating. They also took the time to give me an assessment test, understand my fitness goals, and provide a personalized workout and diet plan. Altogether, i am really thankful for the support provided by the trainers and I feel motivated and I am looking forward to continuing my fitness journey here."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4 class="author-name">Balaje SC</h4>
+                        <p class="author-role">Member</p>
+                    </div>
+                </div>
+
+                <!-- 7. Sindhu A (Longest) -->
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <div class="testimonial-content">
+                        <p>"The best gym for the First-timers who are in need of a place that can provide them with correct guidance and direction for achieving their fitness goals. In December of 2025, after carefully considering lots of different options, I finally signed up in Maxora Fitness Zone and I'm so glad that I did. Here are a few of the things I love most about my experiences with Maxora Fitness Zone: It's such a welcoming space. The trainers are so welcoming, encouraging, and supportive. They will assess your fitness and will provide one-on-one consultation, which truly meets you where you are at, offering endless modifications to make sure you can safely engage with the exercise, while also challenging you to reach your potential. There is so much variety in the trainings and you'll never do the same workout twice! I really love this aspect of the experience. I'm so glad to be part of Maxora Fitness community. I genuinely look forward to and enjoy my workouts, and I am grateful I've found a gym and community that values wellness, self-care, and health for life!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4 class="author-name">Sindhu A</h4>
+                        <p class="author-role">Member</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-area">
+                    <h2 class="section-title">Make an Appointment</h2>
+                    <div class="divider"></div>
+                    <p class="contact-lead">Book an enquiry appointment to get in-depth details about our core services, custom packages, and current special offers.</p>
+                    
+                    <div class="rates-callout">
+                        <i class="fas fa-info-circle"></i>
+                        <p><strong>Pricing & Packages:</strong> For rates and membership information, please contact us or book an appointment below.</p>
+                    </div>
+                </div>
+                
+                <div class="form-card">
+                    <form id="appointment-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Your contact number">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="source">Where did you hear about us?</label>
+                            <div class="custom-select-wrapper">
+                                <select id="source" name="source" required>
+                                    <option value="" disabled selected>Select an option</option>
+                                    <option value="Instagram">Instagram</option>
+                                    <option value="Facebook">Facebook</option>
+                                    <option value="Friend/Referral">Friend / Referral / Existing Client</option>
+                                    <option value="Direct Walkin">Direct Walkin</option>
+                                    <option value="Advertisement">Advertisement</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                                <i class="fas fa-chevron-down select-icon"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Additional Details (Optional)</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Any specific services you're interested in?"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block submit-btn">Request Appointment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-text">MAXORA</span>
+                        <span class="logo-sub">FITNESS ZONE</span>
+                    </a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/maxorafitnesszone/" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="tel:+917550084480" class="social-icon"><i class="fas fa-phone-alt"></i></a>
+                    <a href="mailto:maxorafitnesszone@gmail.com" class="social-icon"><i class="far fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Maxora Fitness Zone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
